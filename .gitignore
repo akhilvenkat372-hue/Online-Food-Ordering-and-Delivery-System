@@ -1,0 +1,31 @@
+# Build output
+target/
+build/
+*.class
+*.jar
+!**/lib/*.jar
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
